@@ -1,10 +1,10 @@
 ## 📡 直播源地址
 
-最后更新: 2026-12-16 11:02:02
+最后更新: 2026-12-17 04:37:53
 
 ### 🏆 质量分级
-- **⭐ A级 (官方CDN)**: [https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/tier_a.m3u](https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/tier_a.m3u) (69个)
-- **✅ B级 (可靠聚合)**: [https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/tier_b.m3u](https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/tier_b.m3u) (55个)
+- **⭐ A级 (官方CDN)**: [https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/tier_a.m3u](https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/tier_a.m3u) (68个)
+- **✅ B级 (可靠聚合)**: [https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/tier_b.m3u](https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/tier_b.m3u) (56个)
 - **⚠️ C级 (低置信度)**: [https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/tier_c.m3u](https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/tier_c.m3u) (17个)
 
 ### ✅ 综合验证列表
@@ -28,9 +28,9 @@
 - 总采集: 1366 个
 - 内容验证通过: 166 个
 - IPv6保留: 93 个
-- A级: 69 | B级: 55 | C级: 17
-- 验证耗时: 409.93 秒
-- 更新时间: 2026-12-16T11:02:02.659298
+- A级: 68 | B级: 56 | C级: 17
+- 验证耗时: 395.36 秒
+- 更新时间: 2026-12-17T04:37:53.593973
 
 ---
 
