@@ -1,6 +1,6 @@
 ## 📡 直播源地址
 
-最后更新: 2026-12-20 03:36:54
+最后更新: 2026-12-21 03:56:25
 
 ### 🏆 质量分级
 - **⭐ A级 (官方CDN)**: [https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/tier_a.m3u](https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/tier_a.m3u) (68个)
@@ -29,8 +29,8 @@
 - 内容验证通过: 166 个
 - IPv6保留: 93 个
 - A级: 68 | B级: 54 | C级: 18
-- 验证耗时: 388.6 秒
-- 更新时间: 2026-12-20T03:36:54.428093
+- 验证耗时: 392.22 秒
+- 更新时间: 2026-12-21T03:56:25.158717
 
 ---
 
